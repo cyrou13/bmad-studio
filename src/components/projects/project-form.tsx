@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import { InstallProgress } from "./install-progress";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -22,6 +23,7 @@ export function ProjectForm() {
   const router = useRouter();
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [createdProject, setCreatedProject] = useState<{ id: string; name: string } | null>(null);
   const [formData, setFormData] = useState<CreateProjectInput>({
     name: "",
     description: "",
@@ -90,10 +92,12 @@ export function ProjectForm() {
 
       toast({
         title: "Project Created",
-        description: `${data.project.name} has been created successfully.`,
+        description: `${data.project.name} is being set up...`,
       });
 
-      router.push(`/projects/${data.project.id}`);
+      // Show installation progress instead of redirecting immediately
+      setCreatedProject({ id: data.project.id, name: data.project.name });
+      setIsSubmitting(false);
     } catch (error) {
       console.error("Failed to create project:", error);
       toast({
@@ -105,6 +109,32 @@ export function ProjectForm() {
       setIsSubmitting(false);
     }
   };
+
+  // Show installation progress if project was created
+  if (createdProject) {
+    return (
+      <div className="max-w-2xl">
+        <InstallProgress
+          projectId={createdProject.id}
+          onComplete={() => {
+            toast({
+              title: "Setup Complete",
+              description: `${createdProject.name} is ready to use!`,
+            });
+            router.push(`/projects/${createdProject.id}`);
+          }}
+          onError={(error) => {
+            toast({
+              variant: "destructive",
+              title: "Setup Failed",
+              description: error,
+            });
+            // Stay on this page so user can see the error
+          }}
+        />
+      </div>
+    );
+  }
 
   return (
     <form onSubmit={handleSubmit} className="max-w-2xl">

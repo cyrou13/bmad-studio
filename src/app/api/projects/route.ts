@@ -2,9 +2,85 @@ import { NextResponse } from "next/server";
 import { prisma } from "@/lib/db";
 import { createProjectSchema } from "@/lib/validators";
 import { slugify, getWorkspaceRoot, sanitizePath } from "@/lib/utils";
-import { mkdir } from "fs/promises";
+import { getIO } from "@/lib/socket";
+import { installBmad } from "@/lib/bmad/installer";
+import { validateBmadInstallation } from "@/lib/bmad/config-reader";
+import { mkdir, rm } from "fs/promises";
 import { join } from "path";
 import { ZodError } from "zod";
+
+async function triggerBmadInstallation(
+  projectId: string,
+  config: {
+    projectPath: string;
+    userName: string;
+    dialogLang: "en" | "fr";
+    outputLang: "en" | "fr";
+    hasBmad: boolean;
+    hasBmadMd: boolean;
+  }
+) {
+  const io = getIO();
+  const room = `project:${projectId}`;
+
+  try {
+    // Emit initial progress
+    io.to(room).emit("install:step", {
+      projectId,
+      step: "Creating workspace",
+      status: "done",
+    });
+
+    // Run installation
+    await installBmad({
+      ...config,
+      onProgress: (step, status) => {
+        io.to(room).emit("install:step", {
+          projectId,
+          step,
+          status,
+        });
+      },
+    });
+
+    // Validate installation
+    const isValid = await validateBmadInstallation(config.projectPath);
+
+    if (isValid) {
+      // Update project status to ready
+      await prisma.project.update({
+        where: { id: projectId },
+        data: { status: "ready" },
+      });
+
+      io.to(room).emit("install:complete", { projectId });
+    } else {
+      throw new Error("BMAD installation validation failed");
+    }
+  } catch (error) {
+    console.error("[Installation] Error:", error);
+
+    // Update project status to error
+    await prisma.project.update({
+      where: { id: projectId },
+      data: { status: "error" },
+    });
+
+    // Emit error event
+    io.to(room).emit("install:error", {
+      projectId,
+      error: error instanceof Error ? error.message : "Unknown error",
+    });
+
+    // Optionally rollback: delete workspace directory
+    try {
+      await rm(config.projectPath, { recursive: true, force: true });
+      console.log(`[Installation] Rolled back workspace: ${config.projectPath}`);
+    } catch (rmError) {
+      console.error("[Installation] Rollback failed:", rmError);
+    }
+  }
+}
 
 // GET /api/projects - List all projects
 export async function GET() {
@@ -72,8 +148,18 @@ export async function POST(req: Request) {
       },
     });
 
-    // TODO: Trigger BMAD installation (Sprint 2)
-    // For now, just return the project
+    // Trigger BMAD installation asynchronously
+    triggerBmadInstallation(project.id, {
+      projectPath,
+      userName: data.userName,
+      dialogLang: data.dialogLang,
+      outputLang: data.outputLang,
+      hasBmad: data.hasBmad,
+      hasBmadMd: data.hasBmadMd,
+    }).catch((error) => {
+      console.error("[API] BMAD installation failed:", error);
+    });
+
     return NextResponse.json({ project }, { status: 201 });
   } catch (error) {
     if (error instanceof ZodError) {

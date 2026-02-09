@@ -40,20 +40,20 @@ Implementation order is STRICT. Complete and test each sprint before moving on.
 - [x] T01.18: Commit checkpoint
 
 ## Sprint 2 — F02: BMAD Installation
-- [ ] T02.1: Create src/lib/bmad/installer.ts (spawn npx bmad-method install + stdin injection)
-- [ ] T02.2: Map ALL interactive questions from bmad-method install to automated responses
-- [ ] T02.3: Map ALL interactive questions from bmad-md install to automated responses
-- [ ] T02.4: Create src/lib/bmad/config-reader.ts (read installed config)
-- [ ] T02.5: Integrate installer into POST /api/projects (after DB insert, trigger install)
-- [ ] T02.6: Emit Socket.IO events for install progress: install:step, install:progress, install:complete, install:error
-- [ ] T02.7: Create InstallProgress component (visual stepper with status per step)
-- [ ] T02.8: Wire InstallProgress into project creation flow (show after form submit)
-- [ ] T02.9: Handle errors: timeout (120s), process crash, rollback (delete workspace dir)
-- [ ] T02.10: Write unit tests: installer.test.ts (mock execa, verify stdin sequence)
-- [ ] T02.11: Write E2E test: bmad-install.spec.ts (create project with BMAD → verify ready status)
-- [ ] T02.12: Run all tests. Fix failures.
-- [ ] T02.13: Verify in Chrome: create project → watch stepper → lands on dashboard
-- [ ] T02.14: Commit checkpoint
+- [x] T02.1: Create src/lib/bmad/installer.ts (spawn npx bmad-method install + stdin injection)
+- [x] T02.2: Map ALL interactive questions from bmad-method install to automated responses
+- [x] T02.3: Map ALL interactive questions from bmad-md install to automated responses
+- [x] T02.4: Create src/lib/bmad/config-reader.ts (read installed config)
+- [x] T02.5: Integrate installer into POST /api/projects (after DB insert, trigger install)
+- [x] T02.6: Emit Socket.IO events for install progress: install:step, install:progress, install:complete, install:error
+- [x] T02.7: Create InstallProgress component (visual stepper with status per step)
+- [x] T02.8: Wire InstallProgress into project creation flow (show after form submit)
+- [x] T02.9: Handle errors: timeout (120s), process crash, rollback (delete workspace dir)
+- [x] T02.10: Write unit tests: installer.test.ts (mock execa, verify stdin sequence)
+- [x] T02.11: Write E2E test: bmad-install.spec.ts (create project with BMAD → verify ready status)
+- [x] T02.12: Run all tests. Fix failures.
+- [x] T02.13: Verify in Chrome: create project → watch stepper → lands on dashboard
+- [x] T02.14: Commit checkpoint
 
 ## Sprint 3 — F03: Agent Discovery
 - [ ] T03.1: Create src/lib/claude-code/agent-discovery.ts (scan .claude/commands/)
