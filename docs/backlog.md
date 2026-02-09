@@ -56,20 +56,20 @@ Implementation order is STRICT. Complete and test each sprint before moving on.
 - [x] T02.14: Commit checkpoint
 
 ## Sprint 3 — F03: Agent Discovery
-- [ ] T03.1: Create src/lib/claude-code/agent-discovery.ts (scan .claude/commands/)
-- [ ] T03.2: Create agent icon/color mapping utility
-- [ ] T03.3: Create API route GET /api/agents/[projectId]
-- [ ] T03.4: Create AgentCard component (icon, name, description, launch button)
-- [ ] T03.5: Create AgentGrid component
-- [ ] T03.6: Create AgentBadge component
-- [ ] T03.7: Create project dashboard page /projects/[id]/page.tsx (agents section + files section + sessions section)
-- [ ] T03.8: Create test fixtures: tests/fixtures/bmad-agents/ (3 sample agent files)
-- [ ] T03.9: Write unit tests: agent-discovery.test.ts (with fixtures)
-- [ ] T03.10: Write component tests: agent-card.test.tsx
-- [ ] T03.11: Write E2E test: navigate to dashboard → verify agents displayed
-- [ ] T03.12: Run all tests. Fix failures.
-- [ ] T03.13: Verify in Chrome: dashboard shows agents with correct icons, responsive grid
-- [ ] T03.14: Commit checkpoint
+- [x] T03.1: Create src/lib/claude-code/agent-discovery.ts (scan .claude/commands/)
+- [x] T03.2: Create agent icon/color mapping utility
+- [x] T03.3: Create API route GET /api/agents/[projectId]
+- [x] T03.4: Create AgentCard component (icon, name, description, launch button)
+- [x] T03.5: Create AgentGrid component
+- [x] T03.6: Create AgentBadge component
+- [x] T03.7: Create project dashboard page /projects/[id]/page.tsx (agents section + files section + sessions section)
+- [x] T03.8: Create test fixtures: tests/fixtures/bmad-agents/ (3 sample agent files)
+- [x] T03.9: Write unit tests: agent-discovery.test.ts (with fixtures)
+- [x] T03.10: Write component tests: agent-card.test.tsx
+- [x] T03.11: Write E2E test: navigate to dashboard → verify agents displayed
+- [x] T03.12: Run all tests. Fix failures.
+- [x] T03.13: Verify in Chrome: dashboard shows agents with correct icons, responsive grid
+- [x] T03.14: Commit checkpoint
 
 ## Sprint 4 — F04: Agent Session (CRITICAL — largest sprint)
 - [ ] T04.1: Create src/types/stream-events.ts (full typed event definitions)
