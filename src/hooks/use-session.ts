@@ -39,6 +39,8 @@ export function useSession({ sessionId, projectId, onError }: UseSessionOptions)
 
   // Load initial messages from DB
   useEffect(() => {
+    if (!sessionId) return;
+
     fetch(`/api/sessions/${sessionId}`)
       .then((res) => res.json())
       .then((data) => {

@@ -8,6 +8,40 @@ import { useToast } from "@/hooks/use-toast";
 import { Loader2 } from "lucide-react";
 import type { Agent } from "@/types/agent";
 
+function ActiveSession({
+  sessionId,
+  projectId,
+  agent,
+  onError,
+}: {
+  sessionId: string;
+  projectId: string;
+  agent: Agent;
+  onError: (error: string) => void;
+}) {
+  const session = useSession({
+    sessionId,
+    projectId,
+    onError,
+  });
+
+  return (
+    <SessionLayout
+      agentName={agent.displayName}
+      agentCommands={agent.commands}
+      projectId={projectId}
+      status={session.status}
+      messages={session.messages}
+      logs={session.logs}
+      isSending={session.isSending}
+      onSendMessage={session.sendMessage}
+      onStop={session.stopSession}
+      messagesEndRef={session.messagesEndRef}
+      logsEndRef={session.logsEndRef}
+    />
+  );
+}
+
 export default function AgentSessionPage() {
   const params = useParams();
   const router = useRouter();
@@ -68,17 +102,13 @@ export default function AgentSessionPage() {
     createSession();
   }, [projectId, agentSlug, router, toast]);
 
-  const session = useSession({
-    sessionId: sessionId || "",
-    projectId,
-    onError: (error) => {
-      toast({
-        variant: "destructive",
-        title: "Session Error",
-        description: error,
-      });
-    },
-  });
+  const handleError = (error: string) => {
+    toast({
+      variant: "destructive",
+      title: "Session Error",
+      description: error,
+    });
+  };
 
   if (isCreatingSession || !sessionId || !agent) {
     return (
@@ -92,18 +122,11 @@ export default function AgentSessionPage() {
   }
 
   return (
-    <SessionLayout
-      agentName={agent.displayName}
-      agentCommands={agent.commands}
+    <ActiveSession
+      sessionId={sessionId}
       projectId={projectId}
-      status={session.status}
-      messages={session.messages}
-      logs={session.logs}
-      isSending={session.isSending}
-      onSendMessage={session.sendMessage}
-      onStop={session.stopSession}
-      messagesEndRef={session.messagesEndRef}
-      logsEndRef={session.logsEndRef}
+      agent={agent}
+      onError={handleError}
     />
   );
 }

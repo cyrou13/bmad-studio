@@ -7,7 +7,7 @@ import { v4 as uuidv4 } from "uuid";
 import { z } from "zod";
 
 const createSessionSchema = z.object({
-  projectId: z.string().uuid(),
+  projectId: z.string().cuid(),
   agentSlug: z.string().min(1),
 });
 
@@ -37,6 +37,13 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: "Project not found" }, { status: 404 });
     }
 
+    // Get agent name - for now, just format the slug nicely
+    // In a real implementation, we'd fetch this from agent metadata
+    const agentName = data.agentSlug
+      .split("-")
+      .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+      .join(" ");
+
     // Create session in DB
     const sessionId = uuidv4();
     const session = await prisma.session.create({
@@ -44,6 +51,7 @@ export async function POST(req: Request) {
         id: sessionId,
         projectId: data.projectId,
         agentSlug: data.agentSlug,
+        agentName,
         status: "active",
         messages: JSON.stringify([]),
       },
