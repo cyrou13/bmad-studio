@@ -1,0 +1,118 @@
+import { NextResponse } from "next/server";
+import { prisma } from "@/lib/db";
+import { processManager } from "@/lib/claude-code/process-manager";
+import { sessionStore } from "@/lib/claude-code/session-store";
+import { getIO } from "@/lib/socket";
+import { v4 as uuidv4 } from "uuid";
+import { z } from "zod";
+
+const createSessionSchema = z.object({
+  projectId: z.string().uuid(),
+  agentSlug: z.string().min(1),
+});
+
+/**
+ * POST /api/sessions
+ * Create a new agent session and launch it
+ */
+export async function POST(req: Request) {
+  try {
+    const body = await req.json();
+    const data = createSessionSchema.parse(body);
+
+    // Check if there's already an active session
+    if (sessionStore.hasActiveSession()) {
+      return NextResponse.json(
+        { error: "Another session is already active. Stop it before starting a new one." },
+        { status: 409 }
+      );
+    }
+
+    // Get project
+    const project = await prisma.project.findUnique({
+      where: { id: data.projectId },
+    });
+
+    if (!project) {
+      return NextResponse.json({ error: "Project not found" }, { status: 404 });
+    }
+
+    // Create session in DB
+    const sessionId = uuidv4();
+    const session = await prisma.session.create({
+      data: {
+        id: sessionId,
+        projectId: data.projectId,
+        agentSlug: data.agentSlug,
+        status: "active",
+        messages: JSON.stringify([]),
+      },
+    });
+
+    // Register in session store
+    sessionStore.register(sessionId, data.projectId, data.agentSlug);
+
+    // Get Socket.IO instance
+    const io = getIO();
+
+    // Spawn Claude Code process
+    processManager
+      .spawnSession(
+        sessionId,
+        data.agentSlug,
+        project.path,
+        (event) => {
+          // Emit event to session room
+          io.to(`session:${sessionId}`).emit("session:event", event);
+          sessionStore.touch(sessionId);
+        },
+        (error) => {
+          // Emit error
+          io.to(`session:${sessionId}`).emit("session:error", {
+            message: error.message,
+          });
+          sessionStore.updateStatus(sessionId, "error");
+
+          // Update DB
+          prisma.session
+            .update({
+              where: { id: sessionId },
+              data: { status: "error" },
+            })
+            .catch(console.error);
+        },
+        () => {
+          // Session ended
+          io.to(`session:${sessionId}`).emit("session:ended");
+          sessionStore.updateStatus(sessionId, "completed");
+
+          // Update DB
+          prisma.session
+            .update({
+              where: { id: sessionId },
+              data: { status: "completed" },
+            })
+            .catch(console.error);
+        }
+      )
+      .catch((error) => {
+        console.error("Failed to spawn session:", error);
+        sessionStore.updateStatus(sessionId, "error");
+        io.to(`session:${sessionId}`).emit("session:error", {
+          message: error.message,
+        });
+      });
+
+    return NextResponse.json({ session }, { status: 201 });
+  } catch (error) {
+    if (error instanceof z.ZodError) {
+      return NextResponse.json({ error: error.errors }, { status: 400 });
+    }
+
+    console.error("Session creation error:", error);
+    return NextResponse.json(
+      { error: "Failed to create session" },
+      { status: 500 }
+    );
+  }
+}
