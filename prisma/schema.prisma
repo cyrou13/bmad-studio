@@ -1,0 +1,37 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Project {
+  id          String    @id @default(cuid())
+  name        String    @unique
+  description String
+  path        String
+  hasBmad     Boolean   @default(false)
+  hasBmadMd   Boolean   @default(false)
+  userName    String
+  dialogLang  String    @default("en")
+  outputLang  String    @default("en")
+  status      String    @default("creating")
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  sessions    Session[]
+}
+
+model Session {
+  id              String   @id @default(cuid())
+  projectId       String
+  project         Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  agentSlug       String
+  agentName       String
+  claudeSessionId String?
+  status          String   @default("active")
+  messages        String   @default("[]")
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}

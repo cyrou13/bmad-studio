@@ -1,0 +1,21 @@
+version: "3.8"
+services:
+  bmad-studio:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "3000:3000"
+    volumes:
+      - workspaces:/app/workspaces
+      - sqlite-data:/app/prisma
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - WORKSPACE_ROOT=/app/workspaces
+      - DATABASE_URL=file:/app/prisma/bmad-studio.db
+      - PORT=3000
+    restart: unless-stopped
+
+volumes:
+  workspaces:
+  sqlite-data:

@@ -1,0 +1,7 @@
+{"type":"message_start","message":{"id":"msg_01","type":"message","role":"assistant"}}
+{"type":"content_block_start","index":0,"content_block":{"type":"text","text":""}}
+{"type":"content_block_delta","index":0,"delta":{"type":"text_delta","text":"Hello! I'm the "}}
+{"type":"content_block_delta","index":0,"delta":{"type":"text_delta","text":"Business Model Analyst. "}}
+{"type":"content_block_delta","index":0,"delta":{"type":"text_delta","text":"How can I help you today?"}}
+{"type":"content_block_stop","index":0}
+{"type":"message_stop"}
