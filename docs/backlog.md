@@ -20,24 +20,24 @@ Implementation order is STRICT. Complete and test each sprint before moving on.
 - [x] T00.15: Commit checkpoint
 
 ## Sprint 1 — F01: Project CRUD
-- [ ] T01.1: Create API route GET /api/projects (list all)
-- [ ] T01.2: Create API route POST /api/projects (create with Zod validation)
-- [ ] T01.3: Create API route GET /api/projects/[id] (single project)
-- [ ] T01.4: Create API route DELETE /api/projects/[id] (delete + rmdir workspace)
-- [ ] T01.5: Create API route GET /api/health (returns { status: "ok" })
-- [ ] T01.6: Create ProjectCard component
-- [ ] T01.7: Create ProjectList component (grid + empty state)
-- [ ] T01.8: Create ProjectForm component (all fields, Zod client validation, realtime name uniqueness check)
-- [ ] T01.9: Create DeleteProjectDialog component (type project name to confirm)
-- [ ] T01.10: Wire up home page (/) with ProjectList
-- [ ] T01.11: Create /projects/new page with ProjectForm
-- [ ] T01.12: Write unit tests: validators.test.ts (createProject schema)
-- [ ] T01.13: Write unit tests: utils.test.ts (slugify, sanitizePath)
-- [ ] T01.14: Write component tests: project-card.test.tsx, project-form.test.tsx
-- [ ] T01.15: Write E2E test: project-crud.spec.ts (create → list → delete, desktop + mobile)
-- [ ] T01.16: Run all tests. Fix failures.
-- [ ] T01.17: Verify in Chrome: full CRUD flow on desktop AND mobile
-- [ ] T01.18: Commit checkpoint
+- [x] T01.1: Create API route GET /api/projects (list all)
+- [x] T01.2: Create API route POST /api/projects (create with Zod validation)
+- [x] T01.3: Create API route GET /api/projects/[id] (single project)
+- [x] T01.4: Create API route DELETE /api/projects/[id] (delete + rmdir workspace)
+- [x] T01.5: Create API route GET /api/health (returns { status: "ok" })
+- [x] T01.6: Create ProjectCard component
+- [x] T01.7: Create ProjectList component (grid + empty state)
+- [x] T01.8: Create ProjectForm component (all fields, Zod client validation, realtime name uniqueness check)
+- [x] T01.9: Create DeleteProjectDialog component (type project name to confirm)
+- [x] T01.10: Wire up home page (/) with ProjectList
+- [x] T01.11: Create /projects/new page with ProjectForm
+- [x] T01.12: Write unit tests: validators.test.ts (createProject schema)
+- [x] T01.13: Write unit tests: utils.test.ts (slugify, sanitizePath)
+- [x] T01.14: Write component tests: project-card.test.tsx, project-form.test.tsx
+- [x] T01.15: Write E2E test: project-crud.spec.ts (create → list → delete, desktop + mobile)
+- [x] T01.16: Run all tests. Fix failures.
+- [x] T01.17: Verify in Chrome: full CRUD flow on desktop AND mobile
+- [x] T01.18: Commit checkpoint
 
 ## Sprint 2 — F02: BMAD Installation
 - [ ] T02.1: Create src/lib/bmad/installer.ts (spawn npx bmad-method install + stdin injection)
