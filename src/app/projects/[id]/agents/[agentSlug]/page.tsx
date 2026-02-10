@@ -58,13 +58,13 @@ export default function AgentSessionPage() {
   const [isCreatingSession, setIsCreatingSession] = useState(true);
   const sessionCreatedRef = useRef(false);
 
-  // Create session on mount
+  // Find or create session on mount
   useEffect(() => {
     // Prevent double execution in React StrictMode
     if (sessionCreatedRef.current) return;
     sessionCreatedRef.current = true;
 
-    const createSession = async () => {
+    const findOrCreateSession = async () => {
       try {
         // Fetch agent details
         const agentsRes = await fetch(`/api/agents/${projectId}`);
@@ -78,7 +78,29 @@ export default function AgentSessionPage() {
         }
         setAgent(foundAgent);
 
-        // Create session
+        // Check for existing active session for this agent
+        const existingRes = await fetch(
+          `/api/sessions?projectId=${projectId}&agentSlug=${agentSlug}&activeOnly=true`
+        );
+
+        if (existingRes.ok) {
+          const existingData = await existingRes.json();
+          if (existingData.sessions && existingData.sessions.length > 0) {
+            // Reuse the most recent active session
+            const existingSession = existingData.sessions[0];
+            console.log("[Agent] Reconnecting to existing session:", existingSession.id);
+            setSessionId(existingSession.id);
+            toast({
+              title: "Session Reconnected",
+              description: "Continuing your previous conversation",
+            });
+            setIsCreatingSession(false);
+            return;
+          }
+        }
+
+        // No existing session, create a new one
+        console.log("[Agent] Creating new session");
         const sessionRes = await fetch("/api/sessions", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -96,7 +118,7 @@ export default function AgentSessionPage() {
         const sessionData = await sessionRes.json();
         setSessionId(sessionData.session.id);
       } catch (error) {
-        console.error("Failed to create session:", error);
+        console.error("Failed to initialize session:", error);
         toast({
           variant: "destructive",
           title: "Error",
@@ -108,7 +130,7 @@ export default function AgentSessionPage() {
       }
     };
 
-    createSession();
+    findOrCreateSession();
   }, [projectId, agentSlug, router, toast]);
 
   const handleError = (error: string) => {
@@ -124,7 +146,10 @@ export default function AgentSessionPage() {
       <div className="flex items-center justify-center h-screen">
         <div className="text-center">
           <Loader2 className="h-8 w-8 animate-spin mx-auto mb-4 text-muted-foreground" />
-          <p className="text-sm text-muted-foreground">Starting session...</p>
+          <p className="text-sm text-muted-foreground">Connecting to session...</p>
+          <p className="text-xs text-muted-foreground mt-2">
+            Checking for existing conversations
+          </p>
         </div>
       </div>
     );

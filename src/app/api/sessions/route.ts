@@ -12,13 +12,15 @@ const createSessionSchema = z.object({
 });
 
 /**
- * GET /api/sessions?projectId=xxx
- * List all sessions for a project
+ * GET /api/sessions?projectId=xxx&agentSlug=xxx&activeOnly=true
+ * List all sessions for a project, optionally filtered by agent
  */
 export async function GET(req: Request) {
   try {
     const { searchParams } = new URL(req.url);
     const projectId = searchParams.get("projectId");
+    const agentSlug = searchParams.get("agentSlug");
+    const activeOnly = searchParams.get("activeOnly") === "true";
 
     if (!projectId) {
       return NextResponse.json(
@@ -27,8 +29,18 @@ export async function GET(req: Request) {
       );
     }
 
+    const where: any = { projectId };
+
+    if (agentSlug) {
+      where.agentSlug = agentSlug;
+    }
+
+    if (activeOnly) {
+      where.status = "active";
+    }
+
     const sessions = await prisma.session.findMany({
-      where: { projectId },
+      where,
       orderBy: { createdAt: "desc" },
     });
 
