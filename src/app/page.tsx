@@ -65,7 +65,7 @@ export default function HomePage() {
 
   if (isLoading) {
     return (
-      <div className="space-y-4">
+      <div className="p-4 md:p-6 space-y-4">
         <Skeleton className="h-12 w-48" />
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           <Skeleton className="h-64" />
@@ -77,7 +77,7 @@ export default function HomePage() {
   }
 
   return (
-    <>
+    <div className="p-4 md:p-6">
       <ProjectList projects={projects} onDelete={setProjectToDelete} />
       <DeleteProjectDialog
         project={projectToDelete}
@@ -85,6 +85,6 @@ export default function HomePage() {
         onClose={() => setProjectToDelete(null)}
         onConfirm={handleDelete}
       />
-    </>
+    </div>
   );
 }

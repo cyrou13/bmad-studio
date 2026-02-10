@@ -13,35 +13,38 @@ export function ChatMessage({ role, content, timestamp }: ChatMessageProps) {
 
   return (
     <div
-      className={`flex gap-3 p-4 ${
-        isUser ? "bg-muted/50" : "bg-background"
+      data-testid="chat-message"
+      className={`flex gap-5 p-5 border-b border-l-4 transition-all duration-200 animate-fadeIn ${
+        isUser
+          ? "bg-[var(--bg-secondary)] border-l-[var(--accent-primary)]"
+          : "bg-[var(--bg-primary)] border-l-[var(--regulatory-primary)]"
       }`}
     >
       {/* Avatar */}
       <div
-        className={`flex-shrink-0 w-8 h-8 rounded-lg flex items-center justify-center ${
+        className={`flex-shrink-0 w-11 h-11 rounded-lg flex items-center justify-center shadow-sm ${
           isUser
             ? "bg-primary text-primary-foreground"
-            : "bg-muted text-muted-foreground"
+            : "bg-muted text-foreground"
         }`}
       >
-        {isUser ? <User className="h-4 w-4" /> : <Bot className="h-4 w-4" />}
+        {isUser ? <User className="h-5 w-5" /> : <Bot className="h-5 w-5" />}
       </div>
 
       {/* Content */}
       <div className="flex-1 min-w-0">
-        <div className="flex items-baseline gap-2 mb-1">
-          <span className="font-semibold text-sm">
+        <div className="flex items-baseline gap-3 mb-2">
+          <span className="font-bold text-base text-foreground">
             {isUser ? "You" : "Agent"}
           </span>
-          <span className="text-xs text-muted-foreground">
+          <span className="text-sm text-muted-foreground font-medium">
             {new Date(timestamp).toLocaleTimeString()}
           </span>
         </div>
 
-        <div className="prose prose-sm dark:prose-invert max-w-none">
+        <div className="prose prose-base dark:prose-invert max-w-none text-foreground">
           {isUser ? (
-            <p className="whitespace-pre-wrap">{content}</p>
+            <p className="whitespace-pre-wrap m-0 text-base">{content}</p>
           ) : (
             <ReactMarkdown
               remarkPlugins={[remarkGfm]}
@@ -50,14 +53,14 @@ export function ChatMessage({ role, content, timestamp }: ChatMessageProps) {
                 code({ node, inline, className, children, ...props }) {
                   return inline ? (
                     <code
-                      className="px-1 py-0.5 rounded bg-muted text-sm"
+                      className="px-2 py-1 rounded bg-muted text-base font-mono border"
                       {...props}
                     >
                       {children}
                     </code>
                   ) : (
                     <code
-                      className="block p-2 rounded bg-muted text-sm overflow-x-auto"
+                      className="block p-4 rounded bg-muted text-base overflow-x-auto font-mono border"
                       {...props}
                     >
                       {children}
@@ -68,7 +71,7 @@ export function ChatMessage({ role, content, timestamp }: ChatMessageProps) {
                 a({ node, children, ...props }) {
                   return (
                     <a
-                      className="text-primary hover:underline"
+                      className="text-primary hover:underline font-semibold"
                       target="_blank"
                       rel="noopener noreferrer"
                       {...props}

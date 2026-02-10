@@ -14,16 +14,49 @@ interface AgentIconMapping {
 }
 
 const ICON_MAPPINGS: AgentIconMapping[] = [
+  // Core BMAD agents
+  { pattern: /master/i, icon: "Crown", color: "text-amber-500" },
   { pattern: /analyst/i, icon: "BarChart3", color: "text-blue-500" },
   { pattern: /architect/i, icon: "Blocks", color: "text-purple-500" },
   { pattern: /design/i, icon: "Palette", color: "text-pink-500" },
-  { pattern: /pm|manager/i, icon: "ClipboardList", color: "text-green-500" },
+  { pattern: /pm(?!s)|project.*manager/i, icon: "ClipboardList", color: "text-green-500" },
   { pattern: /dev|developer/i, icon: "Code", color: "text-yellow-500" },
-  { pattern: /qa|test|quality/i, icon: "ShieldCheck", color: "text-orange-500" },
-  { pattern: /doc|write|documentation/i, icon: "BookOpen", color: "text-cyan-500" },
+  { pattern: /qa(?!-).*|test(?!-)/i, icon: "ShieldCheck", color: "text-orange-500" },
+  { pattern: /tech.*writer|documentation/i, icon: "BookOpen", color: "text-cyan-500" },
+  { pattern: /scrum.*master|sm$/i, icon: "Users", color: "text-teal-500" },
+
+  // BMAD-MD medical device agents
+  { pattern: /biostatistician/i, icon: "TrendingUp", color: "text-violet-500" },
+  { pattern: /clinical.*evaluator/i, icon: "Activity", color: "text-rose-500" },
+  { pattern: /cybersec/i, icon: "ShieldAlert", color: "text-red-600" },
+  { pattern: /data.*governance/i, icon: "Database", color: "text-indigo-500" },
+  { pattern: /human.*factors/i, icon: "UserCog", color: "text-sky-500" },
+  { pattern: /pms.*officer/i, icon: "Eye", color: "text-emerald-500" },
+  { pattern: /quality.*manager/i, icon: "Award", color: "text-amber-600" },
+  { pattern: /regulatory/i, icon: "Scale", color: "text-slate-600" },
+  { pattern: /risk.*manager/i, icon: "AlertTriangle", color: "text-orange-600" },
+  { pattern: /ai.*ethics/i, icon: "Brain", color: "text-purple-600" },
 ];
 
 const DEFAULT_ICON = { icon: "Bot", color: "text-gray-500" };
+
+// Agent priority for sorting
+function getAgentPriority(slug: string): number {
+  // Core workflow agents first
+  if (slug.includes("master")) return 1;
+  if (slug.match(/^bmm-(pm|architect|analyst)$/)) return 2;
+  if (slug.match(/^bmm-(ux-designer|dev|qa)$/)) return 3;
+  if (slug.match(/^bmm-(tech-writer|sm)$/)) return 4;
+  if (slug.startsWith("bmm-")) return 5; // Other BMM agents
+
+  // BMAD-MD agents second
+  if (slug.startsWith("bmmd-")) return 6;
+
+  // Workflows and utilities last
+  if (!slug.startsWith("bmm") && !slug.includes("master")) return 7;
+
+  return 8;
+}
 
 export function getAgentIconAndColor(slug: string): { icon: string; color: string } {
   for (const mapping of ICON_MAPPINGS) {
@@ -133,6 +166,10 @@ export async function discoverAgents(projectPath: string): Promise<Agent[]> {
     }
   }
 
-  // Sort agents by display name
-  return agents.sort((a, b) => a.displayName.localeCompare(b.displayName));
+  // Sort agents by priority, then by display name
+  return agents.sort((a, b) => {
+    const priorityDiff = getAgentPriority(a.slug) - getAgentPriority(b.slug);
+    if (priorityDiff !== 0) return priorityDiff;
+    return a.displayName.localeCompare(b.displayName);
+  });
 }

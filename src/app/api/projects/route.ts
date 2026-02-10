@@ -31,7 +31,7 @@ async function triggerBmadInstallation(
       status: "done",
     });
 
-    // Run installation
+    // Run installation with progress and log streaming
     await installBmad({
       ...config,
       onProgress: (step, status) => {
@@ -39,6 +39,15 @@ async function triggerBmadInstallation(
           projectId,
           step,
           status,
+        });
+      },
+      onLog: (source, text, isError) => {
+        io.to(room).emit("install:log", {
+          projectId,
+          source,
+          text,
+          isError,
+          timestamp: new Date().toISOString(),
         });
       },
     });

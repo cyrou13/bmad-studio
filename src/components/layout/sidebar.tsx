@@ -4,10 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Home, FolderKanban, Settings } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { ThemeToggle } from "./theme-toggle";
 
 const navItems = [
-  { href: "/", label: "Home", icon: Home },
-  { href: "/projects", label: "Projects", icon: FolderKanban },
+  { href: "/", label: "Projects", icon: FolderKanban },
 ];
 
 export function Sidebar() {
@@ -45,6 +45,12 @@ export function Sidebar() {
           })}
         </ul>
       </nav>
+      <div className="border-t p-4">
+        <div className="flex items-center justify-between">
+          <span className="text-sm text-muted-foreground">Theme</span>
+          <ThemeToggle />
+        </div>
+      </div>
     </aside>
   );
 }

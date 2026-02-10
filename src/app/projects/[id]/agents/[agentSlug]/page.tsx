@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { SessionLayout } from "@/components/session/session-layout";
 import { useSession } from "@/hooks/use-session";
@@ -24,6 +24,10 @@ function ActiveSession({
     projectId,
     onError,
   });
+
+  // Note: Auto-stop on unmount is disabled due to React StrictMode issues in development
+  // Sessions will be cleaned up by the stale session detection in the API
+  // Users can manually stop sessions using the Stop button
 
   return (
     <SessionLayout
@@ -52,9 +56,14 @@ export default function AgentSessionPage() {
   const [sessionId, setSessionId] = useState<string | null>(null);
   const [agent, setAgent] = useState<Agent | null>(null);
   const [isCreatingSession, setIsCreatingSession] = useState(true);
+  const sessionCreatedRef = useRef(false);
 
   // Create session on mount
   useEffect(() => {
+    // Prevent double execution in React StrictMode
+    if (sessionCreatedRef.current) return;
+    sessionCreatedRef.current = true;
+
     const createSession = async () => {
       try {
         // Fetch agent details

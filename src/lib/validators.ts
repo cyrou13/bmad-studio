@@ -9,8 +9,9 @@ export const createProjectSchema = z
       .regex(/^[a-zA-Z0-9\s-]+$/, "Name can only contain letters, numbers, spaces, and hyphens"),
     description: z
       .string()
-      .min(10, "Description must be at least 10 characters")
-      .max(500, "Description must be at most 500 characters"),
+      .max(500, "Description must be at most 500 characters")
+      .optional()
+      .default(""),
     hasBmad: z.boolean(),
     hasBmadMd: z.boolean(),
     userName: z

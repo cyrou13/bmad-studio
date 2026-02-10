@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { InstallProgress } from "./install-progress";
+import { InstallDebugWindow } from "./install-debug-window";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -49,8 +50,8 @@ export function ProjectForm() {
     if (!/^[a-zA-Z0-9\s-]+$/.test(formData.name)) {
       newErrors.name = "Name can only contain letters, numbers, spaces, and hyphens";
     }
-    if (formData.description.length < 10 || formData.description.length > 500) {
-      newErrors.description = "Description must be between 10 and 500 characters";
+    if (formData.description.length > 500) {
+      newErrors.description = "Description must be at most 500 characters";
     }
     if (!formData.hasBmad && !formData.hasBmadMd) {
       newErrors.hasBmad = "At least one of BMAD or BMAD-MD must be selected";
@@ -113,23 +114,34 @@ export function ProjectForm() {
   // Show installation progress if project was created
   if (createdProject) {
     return (
-      <div className="max-w-2xl">
-        <InstallProgress
+      <div className="space-y-4">
+        <div className="max-w-2xl">
+          <InstallProgress
+            projectId={createdProject.id}
+            onComplete={() => {
+              toast({
+                title: "Setup Complete",
+                description: `${createdProject.name} is ready to use!`,
+              });
+              router.push(`/projects/${createdProject.id}`);
+            }}
+            onError={(error) => {
+              toast({
+                variant: "destructive",
+                title: "Setup Failed",
+                description: error,
+              });
+              // Stay on this page so user can see the error
+            }}
+          />
+        </div>
+
+        {/* Debug window for monitoring installation logs */}
+        <InstallDebugWindow
           projectId={createdProject.id}
-          onComplete={() => {
-            toast({
-              title: "Setup Complete",
-              description: `${createdProject.name} is ready to use!`,
-            });
-            router.push(`/projects/${createdProject.id}`);
-          }}
-          onError={(error) => {
-            toast({
-              variant: "destructive",
-              title: "Setup Failed",
-              description: error,
-            });
-            // Stay on this page so user can see the error
+          projectName={createdProject.name}
+          onClose={() => {
+            // Optional: allow closing the debug window
           }}
         />
       </div>
@@ -166,15 +178,14 @@ export function ProjectForm() {
           {/* Description */}
           <div className="space-y-2">
             <Label htmlFor="description">
-              Description <span className="text-destructive">*</span>
+              Description
             </Label>
             <Textarea
               id="description"
               value={formData.description}
               onChange={(e) => setFormData({ ...formData, description: e.target.value })}
-              placeholder="Describe your project..."
+              placeholder="Describe your project (optional)..."
               rows={4}
-              required
             />
             {errors.description && (
               <p className="text-sm text-destructive">{errors.description}</p>

@@ -30,7 +30,7 @@ export type StreamEvent = ChatEvent | LogEvent | StatusEvent;
 
 /**
  * Raw event types from Claude Code CLI stream-json output
- * Based on Anthropic API message stream events
+ * Based on Anthropic API message stream events + Claude Code system events
  */
 export type RawStreamEvent =
   | MessageStartEvent
@@ -39,7 +39,9 @@ export type RawStreamEvent =
   | ContentBlockStopEvent
   | MessageDeltaEvent
   | MessageStopEvent
-  | ErrorEvent;
+  | ErrorEvent
+  | SystemEvent
+  | AssistantMessageEvent;
 
 export interface MessageStartEvent {
   type: "message_start";
@@ -110,4 +112,28 @@ export interface ErrorEvent {
     type: string;
     message: string;
   };
+}
+
+export interface SystemEvent {
+  type: "system";
+  subtype: "init" | "print" | "tool_start" | "tool_end" | "session_end";
+  [key: string]: unknown; // Allow additional fields
+}
+
+export interface AssistantMessageEvent {
+  type: "assistant";
+  message: {
+    role: "assistant";
+    content: Array<{
+      type: "text" | "tool_use";
+      text?: string;
+      id?: string;
+      name?: string;
+      input?: Record<string, unknown>;
+    }>;
+    model: string;
+    id: string;
+    [key: string]: unknown;
+  };
+  [key: string]: unknown;
 }

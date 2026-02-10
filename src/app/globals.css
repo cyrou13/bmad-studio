@@ -1,55 +1,403 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+/* ========================================
+   BMAD Studio Design System v2.0
+   "Clinical Precision meets Developer Ergonomics"
+   ======================================== */
+
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
-    --primary: 221.2 83.2% 53.3%;
-    --primary-foreground: 210 40% 98%;
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 221.2 83.2% 53.3%;
-    --radius: 0.5rem;
-  }
+    /* ========================================
+       BASE COLORS (Dark Mode Premium)
+       ======================================== */
 
-  .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
-    --primary: 217.2 91.2% 59.8%;
-    --primary-foreground: 222.2 47.4% 11.2%;
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 224.3 76.3% 48%;
+    /* Backgrounds */
+    --bg-primary: #0a0a0b;
+    --bg-secondary: #141416;
+    --bg-tertiary: #1c1c1f;
+    --bg-elevated: #232327;
+    --bg-overlay: rgba(10, 10, 11, 0.8);
+
+    /* Text */
+    --text-primary: #ededef;
+    --text-secondary: #a1a1aa;
+    --text-tertiary: #6b6b70;
+    --text-inverse: #0a0a0b;
+
+    /* Borders */
+    --border-subtle: #27272a;
+    --border-default: #3a3a3f;
+    --border-focus: #52525b;
+    --border-strong: #6b6b70;
+
+    /* Brand/Accent */
+    --accent-primary: #3b82f6;
+    --accent-hover: #2563eb;
+    --accent-active: #1d4ed8;
+    --accent-subtle: rgba(59, 130, 246, 0.1);
+    --accent-border: rgba(59, 130, 246, 0.3);
+
+    /* ========================================
+       WORKFLOW PHASE COLORS
+       ======================================== */
+
+    --phase-analysis: #10b981;
+    --phase-analysis-bg: rgba(16, 185, 129, 0.1);
+    --phase-analysis-border: rgba(16, 185, 129, 0.3);
+
+    --phase-planning: #6366f1;
+    --phase-planning-bg: rgba(99, 102, 241, 0.1);
+    --phase-planning-border: rgba(99, 102, 241, 0.3);
+
+    --phase-solutioning: #8b5cf6;
+    --phase-solutioning-bg: rgba(139, 92, 246, 0.1);
+    --phase-solutioning-border: rgba(139, 92, 246, 0.3);
+
+    --phase-sprint: #f59e0b;
+    --phase-sprint-bg: rgba(245, 158, 11, 0.1);
+    --phase-sprint-border: rgba(245, 158, 11, 0.3);
+
+    --phase-release: #ef4444;
+    --phase-release-bg: rgba(239, 68, 68, 0.1);
+    --phase-release-border: rgba(239, 68, 68, 0.3);
+
+    /* ========================================
+       REGULATORY (BMAD-MD) - Rose/Rouge accent
+       ======================================== */
+
+    --regulatory-primary: #f43f5e;
+    --regulatory-bg: rgba(244, 63, 94, 0.1);
+    --regulatory-border: rgba(244, 63, 94, 0.4);
+    --regulatory-glow: rgba(244, 63, 94, 0.3);
+
+    /* ========================================
+       CORE AGENTS - Bleu accent
+       ======================================== */
+
+    --core-primary: #3b82f6;
+    --core-bg: rgba(59, 130, 246, 0.1);
+    --core-border: rgba(59, 130, 246, 0.4);
+    --core-glow: rgba(59, 130, 246, 0.3);
+
+    /* ========================================
+       GATE STATUS
+       ======================================== */
+
+    --gate-passed: #10b981;
+    --gate-passed-bg: rgba(16, 185, 129, 0.15);
+    --gate-pending: #f59e0b;
+    --gate-pending-bg: rgba(245, 158, 11, 0.15);
+    --gate-locked: #6b6b70;
+    --gate-locked-bg: rgba(107, 107, 112, 0.15);
+    --gate-blocked: #ef4444;
+    --gate-blocked-bg: rgba(239, 68, 68, 0.15);
+
+    /* ========================================
+       SEMANTIC COLORS
+       ======================================== */
+
+    --success: #10b981;
+    --success-bg: rgba(16, 185, 129, 0.1);
+    --warning: #f59e0b;
+    --warning-bg: rgba(245, 158, 11, 0.1);
+    --error: #ef4444;
+    --error-bg: rgba(239, 68, 68, 0.1);
+    --info: #3b82f6;
+    --info-bg: rgba(59, 130, 246, 0.1);
+
+    /* ========================================
+       SHADCN/UI COMPATIBILITY
+       (Map new design system to existing variables)
+       ======================================== */
+
+    --background: #0a0a0b;
+    --foreground: #ededef;
+    --card: #141416;
+    --card-foreground: #ededef;
+    --primary: #3b82f6;
+    --primary-foreground: #ffffff;
+    --secondary: #1c1c1f;
+    --secondary-foreground: #ededef;
+    --muted: #27272a;
+    --muted-foreground: #a1a1aa;
+    --accent: #3b82f6;
+    --accent-foreground: #ffffff;
+    --destructive: #ef4444;
+    --destructive-foreground: #ffffff;
+    --border: #3a3a3f;
+    --input: #232327;
+    --ring: #3b82f6;
+    --radius: 0.5rem;
+
+    /* ========================================
+       TYPOGRAPHY
+       ======================================== */
+
+    --font-display: 'JetBrains Mono', monospace;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-mono: 'Fira Code', 'JetBrains Mono', 'Courier New', monospace;
+
+    /* ========================================
+       SPACING & SIZING
+       ======================================== */
+
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.25rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-10: 2.5rem;
+    --space-12: 3rem;
+
+    --radius-sm: 0.375rem;
+    --radius-md: 0.5rem;
+    --radius-lg: 0.75rem;
+    --radius-xl: 1rem;
+
+    /* ========================================
+       SHADOWS
+       ======================================== */
+
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.6);
+    --shadow-glow: 0 0 20px rgba(59, 130, 246, 0.4);
+    --shadow-glow-regulatory: 0 0 20px var(--regulatory-glow);
+
+    /* ========================================
+       TRANSITIONS
+       ======================================== */
+
+    --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: 350ms cubic-bezier(0.4, 0, 0.2, 1);
   }
 }
 
 @layer base {
   * {
     @apply border-border;
+    box-sizing: border-box;
   }
+
+  html {
+    font-size: 16px;
+  }
+
   body {
     @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--text-primary);
+    background-color: var(--bg-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.25;
+    color: var(--text-primary);
+  }
+
+  code, pre {
+    font-family: var(--font-mono);
+  }
+
+  /* Scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--bg-secondary);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--border-strong);
+    border-radius: var(--radius-sm);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--text-tertiary);
+  }
+}
+
+/* ========================================
+   UTILITY CLASSES
+   ======================================== */
+
+@layer utilities {
+  .text-display {
+    font-family: var(--font-display);
+  }
+
+  .text-mono {
+    font-family: var(--font-mono);
+  }
+
+  /* Truncate text */
+  .truncate {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  /* Smooth transitions */
+  .transition-all {
+    transition: all var(--transition-base);
+  }
+
+  .transition-colors {
+    transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast);
+  }
+
+  .transition-transform {
+    transition: transform var(--transition-base);
+  }
+}
+
+/* ========================================
+   ANIMATIONS
+   ======================================== */
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 0 0 10px var(--accent-primary);
+  }
+  50% {
+    box-shadow: 0 0 20px var(--accent-primary), 0 0 30px var(--accent-primary);
+  }
+}
+
+@keyframes bounce {
+  0%, 80%, 100% {
+    transform: scale(0);
+  }
+  40% {
+    transform: scale(1);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+@layer utilities {
+  .animate-fadeIn {
+    animation: fadeIn var(--transition-base) ease-out;
+  }
+
+  .animate-slideInUp {
+    animation: slideInUp var(--transition-base) ease-out;
+  }
+
+  .animate-slideInRight {
+    animation: slideInRight var(--transition-base) ease-out;
+  }
+
+  .animate-pulse {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  /* Stagger delays */
+  .stagger-1 { animation-delay: 50ms; }
+  .stagger-2 { animation-delay: 100ms; }
+  .stagger-3 { animation-delay: 150ms; }
+  .stagger-4 { animation-delay: 200ms; }
+  .stagger-5 { animation-delay: 250ms; }
+  .stagger-6 { animation-delay: 300ms; }
+
+  /* Typing indicator */
+  .typing-dot {
+    animation: bounce 1.4s infinite ease-in-out;
+  }
+  .typing-dot:nth-child(1) { animation-delay: 0s; }
+  .typing-dot:nth-child(2) { animation-delay: 0.2s; }
+  .typing-dot:nth-child(3) { animation-delay: 0.4s; }
+
+  /* Skeleton loader */
+  .skeleton {
+    background: linear-gradient(
+      90deg,
+      var(--bg-secondary) 0%,
+      var(--bg-tertiary) 50%,
+      var(--bg-secondary) 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s ease-in-out infinite;
+  }
+
+  /* Status colors */
+  .status-completed {
+    color: #22c55e;
+    background-color: rgba(34, 197, 94, 0.1);
+    border-color: rgba(34, 197, 94, 0.3);
+  }
+
+  .status-active {
+    color: #3b82f6;
+    background-color: rgba(59, 130, 246, 0.1);
+    border-color: rgba(59, 130, 246, 0.3);
+    animation: pulse 2s infinite;
+  }
+
+  .status-pending {
+    color: var(--text-tertiary);
+    background-color: var(--bg-tertiary);
+    border-color: var(--border-default);
+  }
+
+  .status-error {
+    color: #ef4444;
+    background-color: rgba(239, 68, 68, 0.1);
+    border-color: rgba(239, 68, 68, 0.3);
   }
 }

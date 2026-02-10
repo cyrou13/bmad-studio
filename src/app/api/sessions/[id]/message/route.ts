@@ -33,11 +33,21 @@ export async function POST(
       return NextResponse.json({ error: "Session not found" }, { status: 404 });
     }
 
-    if (session.status !== "active") {
+    // Allow resuming completed/stopped sessions
+    if (session.status === "error") {
       return NextResponse.json(
-        { error: "Session is not active" },
+        { error: "Cannot resume a session that ended in error" },
         { status: 400 }
       );
+    }
+
+    // Reactivate session if needed
+    if (session.status !== "active") {
+      await prisma.session.update({
+        where: { id: params.id },
+        data: { status: "active" },
+      });
+      sessionStore.register(params.id, session.projectId, session.agentSlug);
     }
 
     // Add user message to DB

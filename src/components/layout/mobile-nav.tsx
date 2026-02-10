@@ -6,10 +6,10 @@ import { usePathname } from "next/navigation";
 import { Home, FolderKanban, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
+import { ThemeToggle } from "./theme-toggle";
 
 const navItems = [
-  { href: "/", label: "Home", icon: Home },
-  { href: "/projects", label: "Projects", icon: FolderKanban },
+  { href: "/", label: "Projects", icon: FolderKanban },
 ];
 
 interface MobileNavProps {
@@ -81,6 +81,12 @@ export function MobileNav({ isOpen, onClose }: MobileNavProps) {
             })}
           </ul>
         </nav>
+        <div className="absolute bottom-0 left-0 right-0 border-t p-4 bg-background">
+          <div className="flex items-center justify-between">
+            <span className="text-sm text-muted-foreground">Theme</span>
+            <ThemeToggle />
+          </div>
+        </div>
       </aside>
     </>
   );

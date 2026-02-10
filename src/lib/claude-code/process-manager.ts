@@ -1,4 +1,4 @@
-import { execa, type ExecaChildProcess } from "execa";
+import { spawn, type ChildProcess } from "child_process";
 import { parseStreamLine, createStreamState } from "./stream-parser";
 import type { StreamEvent } from "@/types/stream-events";
 
@@ -6,7 +6,7 @@ export interface SessionProcess {
   sessionId: string;
   agentSlug: string;
   projectPath: string;
-  process: ExecaChildProcess | null;
+  process: ChildProcess | null;
   state: ReturnType<typeof createStreamState>;
   isActive: boolean;
 }
@@ -21,6 +21,8 @@ class ProcessManager {
 
   /**
    * Spawn a new Claude Code session
+   * NOTE: initialOnly parameter - if true, onEnd is NOT called when process exits normally (code 0)
+   * This is because Claude CLI exits after initial greeting, but session should stay active
    */
   async spawnSession(
     sessionId: string,
@@ -28,11 +30,18 @@ class ProcessManager {
     projectPath: string,
     onEvent: (event: StreamEvent) => void,
     onError: (error: Error) => void,
-    onEnd: () => void
+    onEnd: () => void,
+    initialOnly = true
   ): Promise<SessionProcess> {
-    // Enforce single active session
+    // Check for stale sessions (process not running but marked active)
     if (this.activeSession?.isActive) {
-      throw new Error("Another session is already active. Stop it before starting a new one.");
+      // If process is dead/null, clear it
+      if (!this.activeSession.process || this.activeSession.process.killed) {
+        console.log("[ProcessManager] Clearing stale session:", this.activeSession.sessionId);
+        this.activeSession = null;
+      } else {
+        throw new Error("Another session is already active. Stop it before starting a new one.");
+      }
     }
 
     // Rate limiting
@@ -55,64 +64,95 @@ class ProcessManager {
 
     try {
       // Spawn Claude Code CLI
-      const proc = execa(
+      // All agents discovered are from bmad-agent-{slug} files
+      // So we need to prepend /bmad-agent- to the slug
+      // Examples:
+      //   bmm-dev -> /bmad-agent-bmm-dev
+      //   dr-regis -> /bmad-agent-dr-regis
+      //   bmad-master -> /bmad-agent-bmad-master
+      const prompt = `/bmad-agent-${agentSlug}`;
+
+      // For new sessions, don't use --session-id, let Claude create one
+      // We'll track it using our own sessionId in the database
+      // Use child_process.spawn directly - execa buffers when using all:true
+      const proc = spawn(
         "claude",
         [
-          "--session-id",
-          sessionId,
-          "-p",
-          `/${agentSlug}`,
           "--output-format",
           "stream-json",
-          "--cwd",
-          projectPath,
+          "--verbose", // Required for stream-json with print mode
+          prompt, // Pass prompt as positional argument
         ],
         {
-          reject: false,
-          all: true,
-          buffer: false,
+          cwd: projectPath,
+          stdio: ["ignore", "pipe", "pipe"], // stdin ignored, stdout/stderr piped
         }
       );
 
       session.process = proc;
 
-      // Parse stdout line by line
+      console.log(`[ProcessManager] spawnSession - proc.stdout exists:`, !!proc.stdout);
+      console.log(`[ProcessManager] spawnSession - proc.stderr exists:`, !!proc.stderr);
+      console.log(`[ProcessManager] spawnSession - Starting to listen for data`);
+
+      // Parse stdout (stream-json writes to stdout)
       if (proc.stdout) {
         proc.stdout.on("data", (chunk: Buffer) => {
-          const lines = chunk.toString().split("\n");
+          const text = chunk.toString();
+          console.log(`[ProcessManager] spawnSession - Received ${text.length} bytes`);
+          const lines = text.split("\n");
           for (const line of lines) {
+            if (line.trim()) {
+              console.log(`[ProcessManager] spawnSession - Parsing:`, line.substring(0, 100));
+            }
             const event = parseStreamLine(line, session.state);
             if (event) {
+              console.log(`[ProcessManager] spawnSession - Emitting:`, event.channel);
               onEvent(event);
             }
           }
         });
+      } else {
+        console.error(`[ProcessManager] spawnSession - ERROR: proc.stdout is null!`);
       }
 
-      // Handle stderr
+      // Log stderr for debugging
       if (proc.stderr) {
         proc.stderr.on("data", (chunk: Buffer) => {
-          const message = chunk.toString();
-          onEvent({
-            channel: "logs",
-            type: "system",
-            content: message,
-            timestamp: Date.now(),
-          });
+          console.error(`[ProcessManager] spawnSession stderr:`, chunk.toString());
         });
       }
 
       // Handle process end
       proc.on("exit", (code) => {
+        console.log(`[ProcessManager] Process exited with code ${code}, initialOnly=${initialOnly}`);
+
+        // Always mark process as inactive and clear reference
         session.isActive = false;
+        if (this.activeSession?.sessionId === sessionId) {
+          this.activeSession = null;
+        }
+
+        // Call onError for non-zero exit codes
         if (code !== 0 && code !== null) {
           onError(new Error(`Claude Code exited with code ${code}`));
+          onEnd(); // Always call onEnd on error
+        } else if (!initialOnly) {
+          // For sendMessage (initialOnly=false), call onEnd when process completes
+          onEnd();
+        } else {
+          // For initialOnly=true with code=0, do NOT call onEnd
+          // Session should stay active in DB even though process terminated
+          console.log(`[ProcessManager] Initial spawn completed successfully, session stays active`);
         }
-        onEnd();
       });
 
       proc.on("error", (error) => {
         session.isActive = false;
+        // Clear active session reference
+        if (this.activeSession?.sessionId === sessionId) {
+          this.activeSession = null;
+        }
         onError(error);
         onEnd();
       });
@@ -146,56 +186,103 @@ class ProcessManager {
 
     // Create new state for this resume
     const state = createStreamState();
+    let resultReceived = false;
 
     try {
-      const proc = execa(
+      console.log(`[ProcessManager] sendMessage called for session ${sessionId} with message:`, message);
+
+      // Use --continue to resume the most recent session in this directory
+      // No need for --session-id here
+      // Use child_process.spawn directly - execa buffers when using all:true
+      const proc = spawn(
         "claude",
         [
-          "--session-id",
-          sessionId,
-          "--resume",
-          "-p",
-          message,
+          "--continue",
           "--output-format",
           "stream-json",
-          "--cwd",
-          projectPath,
+          "--verbose", // Required for stream-json with print mode
+          message, // Pass message as positional argument
         ],
         {
-          reject: false,
-          all: true,
-          buffer: false,
+          cwd: projectPath,
+          stdio: ["ignore", "pipe", "pipe"], // stdin ignored, stdout/stderr piped
         }
       );
 
-      // Parse stdout
+      console.log(`[ProcessManager] sendMessage - proc.stdout exists:`, !!proc.stdout);
+      console.log(`[ProcessManager] sendMessage - proc.stderr exists:`, !!proc.stderr);
+
       if (proc.stdout) {
+        console.log(`[ProcessManager] sendMessage - Attaching data handler on stdout`);
         proc.stdout.on("data", (chunk: Buffer) => {
-          const lines = chunk.toString().split("\n");
+          const text = chunk.toString();
+          console.log(`[ProcessManager] Received ${text.length} bytes from process`);
+          const lines = text.split("\n");
           for (const line of lines) {
+            if (line.trim()) {
+              console.log(`[ProcessManager] Parsing line:`, line.substring(0, 100));
+
+              // Check if this is a result event (indicates completion)
+              try {
+                const parsed = JSON.parse(line);
+                if (parsed.type === "result") {
+                  resultReceived = true;
+                  console.log(`[ProcessManager] Result received, will terminate process`);
+                }
+              } catch {
+                // Not JSON, continue
+              }
+            }
             const event = parseStreamLine(line, state);
             if (event) {
+              console.log(`[ProcessManager] Emitting event:`, event.channel, event);
               onEvent(event);
             }
           }
         });
+      } else {
+        console.error(`[ProcessManager] ERROR: proc.stdout is null/undefined!`);
       }
 
-      // Handle stderr
+      // Log stderr
       if (proc.stderr) {
         proc.stderr.on("data", (chunk: Buffer) => {
-          const message = chunk.toString();
-          onEvent({
-            channel: "logs",
-            type: "system",
-            content: message,
-            timestamp: Date.now(),
-          });
+          console.error(`[ProcessManager] sendMessage stderr:`, chunk.toString());
         });
       }
 
-      // Wait for completion
-      await proc;
+      // Wait for result or timeout
+      await new Promise<void>((resolve) => {
+        const checkInterval = setInterval(() => {
+          if (resultReceived) {
+            clearInterval(checkInterval);
+            console.log(`[ProcessManager] Killing process after result received`);
+            proc.kill("SIGTERM");
+            // Give it a moment to close gracefully
+            setTimeout(() => {
+              if (proc.exitCode === null) {
+                proc.kill("SIGKILL");
+              }
+              resolve();
+            }, 500);
+          }
+        }, 100);
+
+        // Timeout after 5 minutes
+        setTimeout(() => {
+          clearInterval(checkInterval);
+          console.log(`[ProcessManager] Timeout - killing process`);
+          proc.kill("SIGKILL");
+          resolve();
+        }, 300000);
+
+        // Also resolve on process close (in case it closes naturally)
+        proc.on("close", () => {
+          clearInterval(checkInterval);
+          resolve();
+        });
+      });
+
       onEnd();
     } catch (error) {
       onError(error instanceof Error ? error : new Error(String(error)));
@@ -221,12 +308,12 @@ class ProcessManager {
 
         // Wait up to 5 seconds
         await Promise.race([
-          session.process,
+          new Promise((resolve) => session.process?.on("close", resolve)),
           new Promise((resolve) => setTimeout(resolve, 5000)),
         ]);
 
         // Force kill if still running
-        if (!session.process.killed) {
+        if (session.process.exitCode === null && session.process.signalCode === null) {
           session.process.kill("SIGKILL");
         }
       } catch {

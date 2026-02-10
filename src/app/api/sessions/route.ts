@@ -12,6 +12,37 @@ const createSessionSchema = z.object({
 });
 
 /**
+ * GET /api/sessions?projectId=xxx
+ * List all sessions for a project
+ */
+export async function GET(req: Request) {
+  try {
+    const { searchParams } = new URL(req.url);
+    const projectId = searchParams.get("projectId");
+
+    if (!projectId) {
+      return NextResponse.json(
+        { error: "projectId is required" },
+        { status: 400 }
+      );
+    }
+
+    const sessions = await prisma.session.findMany({
+      where: { projectId },
+      orderBy: { createdAt: "desc" },
+    });
+
+    return NextResponse.json({ sessions });
+  } catch (error) {
+    console.error("Failed to fetch sessions:", error);
+    return NextResponse.json(
+      { error: "Failed to fetch sessions" },
+      { status: 500 }
+    );
+  }
+}
+
+/**
  * POST /api/sessions
  * Create a new agent session and launch it
  */
@@ -20,12 +51,21 @@ export async function POST(req: Request) {
     const body = await req.json();
     const data = createSessionSchema.parse(body);
 
-    // Check if there's already an active session
-    if (sessionStore.hasActiveSession()) {
-      return NextResponse.json(
-        { error: "Another session is already active. Stop it before starting a new one." },
-        { status: 409 }
-      );
+    // Check if there's already an active session (use sessionStore as source of truth)
+    // Note: With Claude CLI, processes exit after each message, so we can't rely on process existence
+    const activeSessionId = sessionStore.getActiveSessionId();
+    if (activeSessionId) {
+      const activeSessionMeta = sessionStore.get(activeSessionId);
+      if (activeSessionMeta && activeSessionMeta.status === "active") {
+        return NextResponse.json(
+          { error: "Another session is already active. Stop it before starting a new one." },
+          { status: 409 }
+        );
+      } else {
+        // Stale session - clear it
+        console.log("[API] Clearing stale session:", activeSessionId);
+        sessionStore.remove(activeSessionId);
+      }
     }
 
     // Get project
@@ -80,6 +120,8 @@ export async function POST(req: Request) {
             message: error.message,
           });
           sessionStore.updateStatus(sessionId, "error");
+          // Ensure cleanup
+          sessionStore.remove(sessionId);
 
           // Update DB
           prisma.session
@@ -93,6 +135,8 @@ export async function POST(req: Request) {
           // Session ended
           io.to(`session:${sessionId}`).emit("session:ended");
           sessionStore.updateStatus(sessionId, "completed");
+          // Ensure cleanup
+          sessionStore.remove(sessionId);
 
           // Update DB
           prisma.session

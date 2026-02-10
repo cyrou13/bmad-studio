@@ -29,11 +29,11 @@ export function useSession({ sessionId, projectId, onError }: UseSessionOptions)
   useEffect(() => {
     if (!socket) return;
 
-    socket.emit("join", `session:${sessionId}`);
+    socket.emit("join:session", sessionId);
     console.log("[Session] Joined room:", `session:${sessionId}`);
 
     return () => {
-      socket.emit("leave", `session:${sessionId}`);
+      // Note: No leave event needed, Socket.IO handles cleanup on disconnect
     };
   }, [socket, sessionId]);
 

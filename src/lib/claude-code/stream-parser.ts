@@ -192,6 +192,98 @@ export function parseStreamLine(line: string, state: StreamState): StreamEvent |
         timestamp,
       } as LogEvent;
 
+    case "system": {
+      const systemEvent = rawEvent as { type: "system"; subtype: string; [key: string]: unknown };
+
+      switch (systemEvent.subtype) {
+        case "init":
+          // Session initialized
+          return {
+            channel: "logs",
+            type: "system",
+            content: "Session initialized",
+            status: "done",
+            timestamp,
+          } as LogEvent;
+
+        case "print":
+          // System print output (stdout/stderr from tools)
+          return {
+            channel: "logs",
+            type: "system",
+            content: String(systemEvent.text || systemEvent.content || ""),
+            status: "done",
+            timestamp,
+          } as LogEvent;
+
+        case "tool_start":
+          // Tool execution started
+          return {
+            channel: "logs",
+            type: "tool_use",
+            tool: String(systemEvent.tool || "unknown"),
+            content: `Executing: ${systemEvent.tool}`,
+            status: "running",
+            timestamp,
+          } as LogEvent;
+
+        case "tool_end":
+          // Tool execution completed
+          return {
+            channel: "logs",
+            type: "tool_result",
+            tool: String(systemEvent.tool || "unknown"),
+            content: String(systemEvent.output || "Done"),
+            status: "done",
+            timestamp,
+          } as LogEvent;
+
+        default:
+          // Log unknown system events for debugging
+          return {
+            channel: "logs",
+            type: "system",
+            content: `System: ${systemEvent.subtype}`,
+            status: "done",
+            timestamp,
+          } as LogEvent;
+      }
+    }
+
+    case "assistant": {
+      // Full assistant message (from --continue mode)
+      const assistantEvent = rawEvent as {
+        type: "assistant";
+        message: {
+          content: Array<{
+            type: string;
+            text?: string;
+            name?: string;
+            input?: Record<string, unknown>;
+          }>;
+        };
+      };
+
+      // Extract text content from message
+      let text = "";
+      for (const block of assistantEvent.message.content) {
+        if (block.type === "text" && block.text) {
+          text += block.text;
+        }
+      }
+
+      if (text.trim()) {
+        return {
+          channel: "chat",
+          role: "assistant",
+          content: text,
+          timestamp,
+        } as ChatEvent;
+      }
+
+      return null;
+    }
+
     default:
       return null;
   }
