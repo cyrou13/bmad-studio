@@ -125,6 +125,33 @@ export async function POST(req: Request) {
           // Emit event to session room
           io.to(`session:${sessionId}`).emit("session:event", event);
           sessionStore.touch(sessionId);
+
+          // If it's a chat event, save to DB
+          if (event.channel === "chat") {
+            prisma.session
+              .findUnique({
+                where: { id: sessionId },
+                select: { messages: true },
+              })
+              .then((currentSession) => {
+                if (!currentSession) return;
+
+                const messages = JSON.parse(currentSession.messages as string);
+                messages.push({
+                  role: event.role,
+                  content: event.content,
+                  timestamp: event.timestamp,
+                });
+
+                console.log(`[API] Saving message for session ${sessionId}, total: ${messages.length}`);
+
+                return prisma.session.update({
+                  where: { id: sessionId },
+                  data: { messages: JSON.stringify(messages) },
+                });
+              })
+              .catch(console.error);
+          }
         },
         (error) => {
           // Emit error

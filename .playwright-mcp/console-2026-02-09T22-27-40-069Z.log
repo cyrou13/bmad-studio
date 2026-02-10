@@ -1,0 +1,8 @@
+[   50932ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/socketio/?EIO=4&transport=polling&t=qu7bo6al:0
+[   52238ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/socketio/?EIO=4&transport=polling&t=qu8c1i82:0
+[   57239ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/socketio/?EIO=4&transport=polling&t=quc6zr2p:0
+[   62240ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/socketio/?EIO=4&transport=polling&t=qug1wut1:0
+[   67243ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/socketio/?EIO=4&transport=polling&t=qujwtjw9:0
+[   72247ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/socketio/?EIO=4&transport=polling&t=qunrscdt:0
+[   77251ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/socketio/?EIO=4&transport=polling&t=qurmto0i:0
+[   82256ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/socketio/?EIO=4&transport=polling&t=quvhthwr:0

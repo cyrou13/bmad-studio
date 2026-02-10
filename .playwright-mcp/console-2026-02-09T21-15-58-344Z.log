@@ -1,0 +1,3 @@
+[   12131ms] [ERROR] Failed to load resource: the server responded with a status of 409 (Conflict) @ http://localhost:3000/api/sessions:0
+[   12132ms] [ERROR] Failed to create session: Error: Another session is already active. Stop it before starting a new one.
+    at createSession (webpack-internal:///(app-pages-browser)/./src/app/projects/[id]/agents/[agentSlug]/page.tsx:95:27) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32

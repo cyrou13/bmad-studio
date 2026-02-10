@@ -35,7 +35,14 @@ export async function GET(
     }
 
     // Parse messages JSON
-    const messages = JSON.parse(session.messages as string);
+    let messages = [];
+    try {
+      messages = JSON.parse(session.messages as string);
+      console.log(`[API] Loaded ${messages.length} messages for session ${params.id}`);
+    } catch (error) {
+      console.error("[API] Failed to parse messages JSON:", error);
+      messages = [];
+    }
 
     return NextResponse.json({
       session: {

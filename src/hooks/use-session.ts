@@ -41,15 +41,28 @@ export function useSession({ sessionId, projectId, onError }: UseSessionOptions)
   useEffect(() => {
     if (!sessionId) return;
 
+    console.log("[Session] Loading messages for session:", sessionId);
+
     fetch(`/api/sessions/${sessionId}`)
-      .then((res) => res.json())
+      .then((res) => {
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status}`);
+        }
+        return res.json();
+      })
       .then((data) => {
+        console.log("[Session] Loaded session data:", data);
+
         if (data.session?.messages) {
+          console.log("[Session] Setting messages:", data.session.messages.length, "messages");
           setMessages(data.session.messages);
+        } else {
+          console.log("[Session] No messages found in session data");
+          setMessages([]);
         }
       })
       .catch((error) => {
-        console.error("Failed to load session messages:", error);
+        console.error("[Session] Failed to load session messages:", error);
         onError?.("Failed to load session history");
       });
   }, [sessionId, onError]);

@@ -1,0 +1,240 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - link "BMAD Studio" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e6]
+        - generic [ref=e8]: BMAD Studio
+      - navigation [ref=e9]:
+        - list [ref=e10]:
+          - listitem [ref=e11]:
+            - link "Projects" [ref=e12] [cursor=pointer]:
+              - /url: /
+              - img [ref=e13]
+              - text: Projects
+    - generic [ref=e15]:
+      - banner [ref=e16]:
+        - navigation [ref=e17]:
+          - link "Projects" [ref=e18] [cursor=pointer]:
+            - /url: /
+          - img [ref=e19]
+          - generic [ref=e21]: Cmlfr8bzs0000dw3r09tg9q03
+      - main [ref=e22]:
+        - generic [ref=e23]:
+          - generic [ref=e32]:
+            - generic [ref=e33]:
+              - generic [ref=e34]:
+                - button [ref=e35] [cursor=pointer]:
+                  - img
+                - generic [ref=e36]:
+                  - heading "Test" [level=1] [ref=e37]
+                  - paragraph
+              - generic [ref=e38]:
+                - generic [ref=e41]: Ready
+                - generic [ref=e42]: BMAD
+                - generic [ref=e43]: FR
+            - button "Refresh" [ref=e44] [cursor=pointer]:
+              - img
+              - text: Refresh
+          - generic [ref=e25]:
+            - generic [ref=e45]:
+              - heading "Workflow Agents & Sessions" [level=2] [ref=e46]
+              - generic [ref=e47]:
+                - generic [ref=e49] [cursor=pointer]:
+                  - generic [ref=e50]:
+                    - generic [ref=e51]: "1"
+                    - img [ref=e53]
+                    - generic [ref=e56]:
+                      - generic [ref=e57]:
+                        - heading "bmad-master" [level=3] [ref=e58]
+                        - generic [ref=e59]: (1 session)
+                      - paragraph [ref=e60]: AI agent for your project
+                  - generic [ref=e61]:
+                    - button "Launch" [ref=e62]:
+                      - img
+                      - text: Launch
+                    - img [ref=e63]
+                - generic [ref=e66] [cursor=pointer]:
+                  - generic [ref=e67]:
+                    - generic [ref=e68]: "2"
+                    - img [ref=e70]
+                    - generic [ref=e73]:
+                      - generic [ref=e74]:
+                        - heading "bmm-pm" [level=3] [ref=e75]
+                        - generic [ref=e76]: (1 session)
+                      - paragraph [ref=e77]: AI agent for your project
+                  - generic [ref=e78]:
+                    - button "Launch" [ref=e79]:
+                      - img
+                      - text: Launch
+                    - img [ref=e80]
+                - generic [ref=e83] [cursor=pointer]:
+                  - generic [ref=e84]:
+                    - generic [ref=e85]: "3"
+                    - img [ref=e87]
+                    - generic [ref=e89]:
+                      - generic [ref=e90]:
+                        - heading "bmm-analyst" [level=3] [ref=e91]
+                        - generic [ref=e92]: Active
+                        - generic [ref=e93]: (3 sessions)
+                      - paragraph [ref=e94]: AI agent for your project
+                  - generic [ref=e95]:
+                    - button "Launch" [ref=e96]:
+                      - img
+                      - text: Launch
+                    - img [ref=e97]
+                - generic [ref=e100] [cursor=pointer]:
+                  - generic [ref=e101]:
+                    - generic [ref=e102]: "4"
+                    - img [ref=e104]
+                    - generic [ref=e107]:
+                      - heading "bmm-architect" [level=3] [ref=e109]
+                      - paragraph [ref=e110]: AI agent for your project
+                  - generic [ref=e111]:
+                    - button "Launch" [ref=e112]:
+                      - img
+                      - text: Launch
+                    - img [ref=e113]
+                - generic [ref=e116] [cursor=pointer]:
+                  - generic [ref=e117]:
+                    - generic [ref=e118]: "5"
+                    - img [ref=e120]
+                    - generic [ref=e126]:
+                      - generic [ref=e127]:
+                        - heading "bmm-ux-designer" [level=3] [ref=e128]
+                        - generic [ref=e129]: (1 session)
+                      - paragraph [ref=e130]: AI agent for your project
+                  - generic [ref=e131]:
+                    - button "Launch" [ref=e132]:
+                      - img
+                      - text: Launch
+                    - img [ref=e133]
+                - generic [ref=e136] [cursor=pointer]:
+                  - generic [ref=e137]:
+                    - generic [ref=e138]: "6"
+                    - img [ref=e140]
+                    - generic [ref=e143]:
+                      - generic [ref=e144]:
+                        - heading "bmm-dev" [level=3] [ref=e145]
+                        - generic [ref=e146]: (1 session)
+                      - paragraph [ref=e147]: AI agent for your project
+                  - generic [ref=e148]:
+                    - button "Launch" [ref=e149]:
+                      - img
+                      - text: Launch
+                    - img [ref=e150]
+                - generic [ref=e153] [cursor=pointer]:
+                  - generic [ref=e154]:
+                    - generic [ref=e155]: "7"
+                    - img [ref=e157]
+                    - generic [ref=e160]:
+                      - generic [ref=e161]:
+                        - heading "bmm-qa" [level=3] [ref=e162]
+                        - generic [ref=e163]: (3 sessions)
+                      - paragraph [ref=e164]: AI agent for your project
+                  - generic [ref=e165]:
+                    - button "Launch" [ref=e166]:
+                      - img
+                      - text: Launch
+                    - img [ref=e167]
+                - generic [ref=e170] [cursor=pointer]:
+                  - generic [ref=e171]:
+                    - generic [ref=e172]: "8"
+                    - img [ref=e174]
+                    - generic [ref=e176]:
+                      - generic [ref=e177]:
+                        - heading "bmm-tech-writer" [level=3] [ref=e178]
+                        - generic [ref=e179]: (1 session)
+                      - paragraph [ref=e180]: AI agent for your project
+                  - generic [ref=e181]:
+                    - button "Launch" [ref=e182]:
+                      - img
+                      - text: Launch
+                    - img [ref=e183]
+                - generic [ref=e186] [cursor=pointer]:
+                  - generic [ref=e187]:
+                    - generic [ref=e188]: "9"
+                    - img [ref=e190]
+                    - generic [ref=e193]:
+                      - generic [ref=e194]:
+                        - heading "bmm-sm" [level=3] [ref=e195]
+                        - generic [ref=e196]: (2 sessions)
+                      - paragraph [ref=e197]: AI agent for your project
+                  - generic [ref=e198]:
+                    - button "Launch" [ref=e199]:
+                      - img
+                      - text: Launch
+                    - img [ref=e200]
+                - generic [ref=e203] [cursor=pointer]:
+                  - generic [ref=e204]:
+                    - generic [ref=e205]: "10"
+                    - img [ref=e207]
+                    - generic [ref=e210]:
+                      - generic [ref=e211]:
+                        - heading "bmm-quick-flow-solo-dev" [level=3] [ref=e212]
+                        - generic [ref=e213]: (1 session)
+                      - paragraph [ref=e214]: AI agent for your project
+                  - generic [ref=e215]:
+                    - button "Launch" [ref=e216]:
+                      - img
+                      - text: Launch
+                    - img [ref=e217]
+            - generic [ref=e219]:
+              - generic [ref=e220]:
+                - heading "Project Files" [level=2] [ref=e221]
+                - button "Download All" [ref=e222] [cursor=pointer]:
+                  - img
+                  - text: Download All
+              - generic [ref=e224]:
+                - generic [ref=e225]:
+                  - generic [ref=e226] [cursor=pointer]:
+                    - img [ref=e228]
+                    - img [ref=e230]
+                    - generic [ref=e232]: _bmad
+                  - generic [ref=e233]:
+                    - generic [ref=e235] [cursor=pointer]:
+                      - img [ref=e237]
+                      - img [ref=e239]
+                      - generic [ref=e241]: _config
+                    - generic [ref=e243] [cursor=pointer]:
+                      - img [ref=e245]
+                      - img [ref=e247]
+                      - generic [ref=e249]: _memory
+                    - generic [ref=e251] [cursor=pointer]:
+                      - img [ref=e253]
+                      - img [ref=e255]
+                      - generic [ref=e257]: bmm
+                    - generic [ref=e259] [cursor=pointer]:
+                      - img [ref=e261]
+                      - img [ref=e263]
+                      - generic [ref=e265]: core
+                - generic [ref=e266]:
+                  - generic [ref=e267] [cursor=pointer]:
+                    - img [ref=e269]
+                    - img [ref=e271]
+                    - generic [ref=e273]: .claude
+                  - generic [ref=e276] [cursor=pointer]:
+                    - img [ref=e278]
+                    - img [ref=e280]
+                    - generic [ref=e282]: commands
+                - generic [ref=e283]:
+                  - generic [ref=e284] [cursor=pointer]:
+                    - img [ref=e286]
+                    - img [ref=e288]
+                    - generic [ref=e290]: "{output_folder}"
+                  - generic [ref=e291]:
+                    - generic [ref=e293] [cursor=pointer]:
+                      - img [ref=e295]
+                      - img [ref=e297]
+                      - generic [ref=e299]: implementation-artifacts
+                    - generic [ref=e301] [cursor=pointer]:
+                      - img [ref=e303]
+                      - img [ref=e305]
+                      - generic [ref=e307]: planning-artifacts
+                - generic [ref=e309] [cursor=pointer]:
+                  - img [ref=e311]
+                  - img [ref=e313]
+                  - generic [ref=e315]: docs
+    - region "Notifications (F8)":
+      - list
+  - alert [ref=e31]

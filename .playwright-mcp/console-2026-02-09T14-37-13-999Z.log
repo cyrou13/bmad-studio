@@ -1,0 +1,1149 @@
+[   17666ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17667ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17676ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://localhost:3002/api/sessions:0
+[   17676ms] [ERROR] Failed to create session: Error: [object Object]
+    at createSession (webpack-internal:///(app-pages-browser)/./src/app/projects/[id]/agents/[agentSlug]/page.tsx:59:27) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17694ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17694ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17699ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://localhost:3002/api/sessions:0
+[   17700ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17700ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17700ms] [ERROR] Failed to create session: Error: [object Object]
+    at createSession (webpack-internal:///(app-pages-browser)/./src/app/projects/[id]/agents/[agentSlug]/page.tsx:59:27) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17708ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17708ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17713ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17713ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17714ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17714ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17719ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17720ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17726ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17726ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17727ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17727ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17731ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17731ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17733ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17733ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17740ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17740ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17746ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17746ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17747ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17747ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17751ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17752ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17758ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17759ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17764ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17764ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17770ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17771ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17781ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17781ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17788ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17788ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17797ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17797ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17802ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17802ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17808ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17808ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17813ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17813ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17817ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17818ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17824ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17824ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17829ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17829ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17834ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17835ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17841ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17841ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17846ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17847ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17851ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17851ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17860ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17861ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17867ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17867ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17873ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17874ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17879ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17879ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17883ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17883ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17888ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17889ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17895ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17895ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17899ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17899ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17905ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17906ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17912ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17912ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17916ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17916ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17922ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17922ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17927ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17927ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17935ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17935ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17942ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17942ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17947ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17947ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17951ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17951ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17957ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17957ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17962ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17962ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17966ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17966ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17971ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17971ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17976ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17976ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17979ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17979ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17983ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17983ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17990ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17990ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17994ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17994ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   17999ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   17999ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18006ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18007ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18020ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18020ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18024ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18024ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18029ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18029ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18033ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18033ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18038ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18038ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18043ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18043ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18047ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18047ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18052ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18052ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18058ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18058ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18063ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18063ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18067ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18067ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18072ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18072ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18076ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18076ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18080ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18080ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18088ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18088ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18092ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18092ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18096ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18096ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18100ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18100ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18106ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18106ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18110ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18110ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18114ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18114ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18117ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18118ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18122ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18122ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18126ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18127ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18130ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18130ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18134ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18134ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18140ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18140ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18144ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18144ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18148ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18149ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18153ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18153ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18157ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18157ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18163ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18163ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18167ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18168ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18175ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18175ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18198ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18198ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18204ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18204ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18212ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18213ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18217ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18217ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18223ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18223ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18228ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18229ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18237ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18238ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18245ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18245ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18251ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18252ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18260ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18260ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18269ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18269ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18299ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18299ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18305ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18305ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18318ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18318ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18326ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18326ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18354ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18354ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18362ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18362ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18368ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18368ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18375ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18375ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18381ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18381ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18390ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18391ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18399ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18399ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18407ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18407ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18414ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18414ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18420ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18420ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18428ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18428ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18432ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18432ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18438ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18439ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18445ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18445ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18449ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18450ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18455ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18455ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18460ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18460ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18465ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18465ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18475ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18476ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18481ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18481ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18488ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18489ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18496ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18497ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18501ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18501ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18509ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18509ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18520ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18521ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18525ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18526ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18530ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18530ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18534ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18534ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18542ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18542ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18550ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18550ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18557ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18557ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18562ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18562ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18566ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18566ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18572ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18572ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18577ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18578ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18581ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18581ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18587ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18587ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18592ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18592ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18596ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18596ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18600ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18600ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18605ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18606ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18610ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18610ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18616ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18616ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18622ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18623ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18626ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18626ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18631ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18631ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18635ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18635ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18640ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18641ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18644ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18644ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18648ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18648ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18653ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18653ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18658ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18658ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18662ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18663ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18666ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18666ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18671ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18671ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18676ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18676ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18679ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18679ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18683ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18683ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18688ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18688ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18695ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18695ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18699ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18699ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18704ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18704ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18709ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18709ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18713ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18713ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18716ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18717ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18721ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18722ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18726ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18726ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18730ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18730ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18734ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18734ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18740ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18740ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18743ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18743ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18747ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18747ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18750ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18751ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18755ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18755ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18759ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18759ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18763ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18763ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18770ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18771ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18775ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18775ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18779ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18780ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18783ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18783ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18788ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18789ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18793ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18793ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18796ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18796ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18800ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18800ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18806ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18806ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18810ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18810ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18813ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18814ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18817ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18817ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18822ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18823ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18827ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18827ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18830ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18831ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18834ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18834ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18839ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18839ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18845ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18846ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18849ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18849ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18854ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18855ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18858ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18859ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18863ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18863ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18866ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18867ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18871ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18872ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18875ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18875ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18880ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18880ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18883ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18883ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18888ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18889ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18893ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18893ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18897ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18897ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18900ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18900ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18905ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18905ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18909ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18909ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18913ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18913ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18920ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18920ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18924ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18924ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18927ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18927ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18936ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18936ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18940ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18940ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18944ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18944ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18948ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18948ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18953ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18954ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18958ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18958ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18962ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18962ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18966ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18966ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18971ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18971ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18975ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18975ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18979ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18979ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18983ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18983ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18987ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18987ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18992ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18992ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   18997ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   18997ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19001ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19001ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19006ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19006ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19010ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19010ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19013ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19014ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19020ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19020ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19026ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19026ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19032ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19032ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19037ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19037ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19041ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19041ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19045ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19045ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19049ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19050ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19055ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19055ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19059ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19059ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19064ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19064ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19068ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19068ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19075ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19075ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19079ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19080ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19084ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19084ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19090ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19090ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19094ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19095ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19098ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19099ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19104ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19104ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19108ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19108ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19112ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19112ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19116ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19116ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19121ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19121ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19125ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19125ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19129ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19129ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19133ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19133ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19137ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19137ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19141ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19141ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19148ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19148ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19153ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19153ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19156ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19157ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19161ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19161ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19165ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19165ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19170ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19170ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19174ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19174ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19177ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19178ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19181ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19181ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19186ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19187ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19192ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19192ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19196ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19196ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19199ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19199ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19204ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19204ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19208ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19208ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19212ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19212ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19215ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19216ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19220ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19220ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19225ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19226ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19230ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19230ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19234ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19234ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19239ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19239ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19243ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19243ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19246ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19246ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19250ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19250ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19255ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19255ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19259ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19259ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19262ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19263ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19266ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19266ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19271ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19271ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19276ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19276ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19280ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19281ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19285ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19285ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19291ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19291ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19296ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19296ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19304ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19304ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19309ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19309ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19313ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19313ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19318ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19318ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19324ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19324ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19329ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19329ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19334ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19334ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19339ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19340ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19347ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19347ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19352ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19352ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19357ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19358ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19362ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19362ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19367ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19367ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19372ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19373ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19379ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19379ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19383ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19384ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19389ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19389ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19394ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19394ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19398ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19398ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19403ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19404ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19408ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19408ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19413ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19413ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19417ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19417ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19423ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19423ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19427ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19428ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19432ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19432ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19438ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19438ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19443ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19443ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19447ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19447ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19455ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19455ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19460ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19461ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19464ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19464ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19468ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19468ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19473ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19473ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19478ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19478ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19481ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19481ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19486ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19486ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19491ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19491ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19495ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19495ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19499ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19499ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19504ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19504ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19509ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19509ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19513ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19513ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19517ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19517ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19521ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19522ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19526ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19527ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19533ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19534ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19540ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19540ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19545ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19546ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19550ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19550ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19555ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19555ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19560ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19561ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19564ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19565ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19568ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19568ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19574ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19575ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19579ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19579ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19583ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19583ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19587ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19588ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19591ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19592ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19595ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19595ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19599ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19600ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19611ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19611ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19615ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19615ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19620ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19621ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19626ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19627ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19630ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19630ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19634ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19634ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19639ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19640ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19643ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19644ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19647ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19647ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19651ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19652ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19657ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19657ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19661ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19661ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19665ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19665ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19670ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19670ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19674ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19674ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19678ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19678ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19684ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19684ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   19691ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3002/api/sessions:0
+[   19691ms] [ERROR] Failed to load session messages: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at eval (webpack-internal:///(app-pages-browser)/./src/hooks/use-session.ts:33:67) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32

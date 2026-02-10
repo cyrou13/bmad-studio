@@ -1,0 +1,2 @@
+[    4789ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/projects?_rsc=1wtp7:0
+[    4812ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/projects:0

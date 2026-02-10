@@ -87,17 +87,27 @@ export async function POST(
 
           // If it's a chat event, save to DB
           if (event.channel === "chat") {
-            const messages = JSON.parse(session.messages as string);
-            messages.push({
-              role: event.role,
-              content: event.content,
-              timestamp: event.timestamp,
-            });
-
+            // IMPORTANT: Reload messages from DB to get the latest state
+            // (other requests may have added messages in the meantime)
             prisma.session
-              .update({
+              .findUnique({
                 where: { id: params.id },
-                data: { messages: JSON.stringify(messages) },
+                select: { messages: true },
+              })
+              .then((currentSession) => {
+                if (!currentSession) return;
+
+                const messages = JSON.parse(currentSession.messages as string);
+                messages.push({
+                  role: event.role,
+                  content: event.content,
+                  timestamp: event.timestamp,
+                });
+
+                return prisma.session.update({
+                  where: { id: params.id },
+                  data: { messages: JSON.stringify(messages) },
+                });
               })
               .catch(console.error);
           }

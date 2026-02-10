@@ -1,0 +1,8 @@
+[    8759ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://localhost:3002/api/sessions:0
+[    8761ms] [ERROR] Failed to create session: Error: [object Object]
+    at createSession (webpack-internal:///(app-pages-browser)/./src/app/projects/[id]/agents/[agentSlug]/page.tsx:91:27) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[    8774ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://localhost:3002/api/sessions:0
+[    8775ms] [ERROR] Failed to create session: Error: [object Object]
+    at createSession (webpack-internal:///(app-pages-browser)/./src/app/projects/[id]/agents/[agentSlug]/page.tsx:91:27) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[   42724ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://localhost:3002/api/sessions:0
+[   63193ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3002/api/sessions:0
