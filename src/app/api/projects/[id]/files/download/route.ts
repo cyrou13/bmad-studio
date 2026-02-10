@@ -32,17 +32,25 @@ export async function GET(
 
     // Output directory path
     const outputPath = path.join(project.path, OUTPUT_FOLDER);
+    const docsPath = path.join(project.path, "docs");
 
-    // Check if output directory exists
-    if (!fs.existsSync(outputPath)) {
+    // Check if at least one directory exists
+    if (!fs.existsSync(outputPath) && !fs.existsSync(docsPath)) {
       return NextResponse.json(
-        { error: "Output directory not found" },
+        { error: "No files directory found" },
         { status: 404 }
       );
     }
 
-    // Handle ZIP download (download entire output folder)
+    // Handle ZIP download (download entire output folder only for now)
     if (isZip) {
+      if (!fs.existsSync(outputPath)) {
+        return NextResponse.json(
+          { error: "Output directory not found" },
+          { status: 404 }
+        );
+      }
+
       const archive = createZipArchive(outputPath, `${project.name}-outputs`);
 
       // Convert archiver stream to web stream
@@ -73,10 +81,29 @@ export async function GET(
       );
     }
 
-    const fullPath = path.join(outputPath, sanitized);
+    // Determine which base directory to use
+    let basePath: string;
+    let relativePath: string;
 
-    // Verify file exists and is within output directory
-    if (!fullPath.startsWith(outputPath)) {
+    if (sanitized.startsWith("docs/") || sanitized.startsWith("docs\\")) {
+      basePath = docsPath;
+      relativePath = sanitized.substring(5); // Remove "docs/" prefix
+    } else if (sanitized.startsWith(OUTPUT_FOLDER + "/") || sanitized.startsWith(OUTPUT_FOLDER + "\\")) {
+      basePath = outputPath;
+      relativePath = sanitized.substring(OUTPUT_FOLDER.length + 1); // Remove "bmad-outputs/" prefix
+    } else {
+      // Default to output path for backwards compatibility
+      basePath = outputPath;
+      relativePath = sanitized;
+    }
+
+    const fullPath = path.join(basePath, relativePath);
+
+    // Verify file exists and is within allowed directories
+    const isInOutputPath = fullPath.startsWith(outputPath);
+    const isInDocsPath = fullPath.startsWith(docsPath);
+
+    if (!isInOutputPath && !isInDocsPath) {
       return NextResponse.json(
         { error: "Invalid file path" },
         { status: 400 }

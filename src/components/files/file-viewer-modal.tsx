@@ -22,7 +22,7 @@ export function FileViewerModal({ file, projectId, onClose }: FileViewerModalPro
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4">
-      <div className="w-full max-w-5xl max-h-[90vh] bg-background rounded-lg shadow-xl flex flex-col">
+      <div className="w-full max-w-5xl max-h-[90vh] bg-white dark:bg-gray-900 rounded-lg shadow-xl flex flex-col">
         {/* Header */}
         <div className="flex items-center justify-between p-4 border-b">
           <div className="flex items-center gap-3 flex-1 min-w-0">
